@@ -1,0 +1,62 @@
+# ============ xcoda-research .gitignore ============
+
+# === 实验数据 ===
+results/raw/
+results/figures/
+results/
+*.csv
+!experiments/datagen/**/*.csv
+
+# === 原始数据集 ===
+datasets/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === 日志 / 进程 ===
+*.log
+*.stdout
+*.pid
+nohup.out
+
+# === 临时文件 ===
+/tmp/xcoda*.csv
+*.tmp
+
+# === Backup files (server work-in-progress) ===
+*.bak.*
+*.bak
+*_bak_*
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === IDE ===
+.vscode/
+.idea/
+.qoder/
+*.swp
+.DS_Store
+
+# === 本地批量脚本 ===
+run_overnight.sh
+run_sensitivity.sh
+run_las_sensitivity.sh
+run_greedy.sh
+
+# === 根目录临时草稿 ===
+/xcoda_worklog_*.md
+/section_*.md
+
+# === 跟 xcoda-research 无关 (避免根目录 k8s-device-plugin/ 误入) ===
+/k8s-device-plugin/
